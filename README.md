@@ -41,12 +41,12 @@ A retail bank is experiencing a **16.07% credit card churn rate** (1,627 attrite
 ### Page 1: Executive Churn Overview
 *Tracks portfolio KPIs, slicers (Card Category, Income, Gender), churn by transaction tier and service contacts, lost spend by card tier, and utilization distribution.*
 
-![Executive Overview](dashboard/executive_overview.png)
+![Executive Overview](dashboards/executive_overview.png)
 
 ### Page 2: Behavioral Drivers & Proactive Retention Action List
 *Visualizes spend vs. transaction clusters across all 10,127 accounts and provides a credit-limit-prioritized outreach table for the 562 high-risk active customers.*
 
-![Retention Action List](dashboard/retention_action_list.png)
+![Retention Action List](dashboards/retention_action_list.png)
 
 ---
 
